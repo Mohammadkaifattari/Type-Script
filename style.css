@@ -1,0 +1,64 @@
+body {
+    font-family: 'Arial', sans-serif;
+    padding: 0%;
+    margin: 0%;
+}
+
+
+
+
+.nav-bar {  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    
+    background-color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    height: 60px;
+    line-height: 60px;
+    width: 100%;
+    max-width: 1210px;
+    margin: 0 auto;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+}
+.nav-bar a {
+    color: #000000;
+    text-decoration: none;
+    margin: 0 1rem;
+    transition: color 0.3s ease;
+}
+.nav-bar a:hover {
+    text-decoration: underline;
+}
+.nav-bar img {
+    height: 30px;
+    width: 30px;
+    margin-right: 1rem;
+}
+.nav-bar .menu {
+    display: flex;
+    align-items: center;
+}
+.nav-bar .menu a {
+    margin: 0 1rem;
+}
+.nav-bar .menu .user-icon {
+    margin-left: 1rem;
+}
+.nav-bar .menu .user-icon:hover {
+    cursor: pointer;
+}
+.nav-bar .menu .user-icon {
+    margin-left: 1rem;
+}
+.nav-bar .menu .user-icon img {
+    height: 24px;
+    width: 24px;
+}
+.nav-bar .menu .user-icon img:hover {
+    cursor: pointer;
+}
+        
